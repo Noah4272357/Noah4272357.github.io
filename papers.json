@@ -1,0 +1,46 @@
+[
+  {
+    "title": "From Distributions to Stochastic Processes: Neural Approximation of Measure-Valued Maps",
+    "authors": [
+      "Yichen Wang",
+      "Ziyi Wang",
+      "Wenlian Lu",
+      "Chenghuang Shen",
+      "Jianfeng Liu",
+      "Zhengdong Xiao",
+      "Longjiu Luo",
+      "Qianrong Wang"
+    ],
+    "year": 2026,
+    "pdf": "papers/distributional.pdf",
+    "abstract": "Learning mappings between probability distributions arises naturally in settings where both inputs and outputs are represented by populations of samples rather than individual observations. This paper develops an approximation-theoretic framework for such distribution-to-distribution learning problems and extends it to mappings between stochastic processes. For continuous operators acting on $W_2$-compact families of finite-dimensional input laws, we establish uniform neural approximation in the 2-Wasserstein metric. Our construction relies on finite law statistics as input representations, a simplex-valued neural map, and a shared atomic output support that guarantees the output is always a valid probability measure. We then extend this approximation principle to probability laws on separable Hilbert spaces via fixed finite-rank orthogonal projections. Together, these results establish the representational feasibility of learning transformations whose inputs and outputs are probability laws rather than deterministic vectors or functions. To assess practical relevance, we construct numerical problems whose target transformations are naturally defined at the level of distributions or probability laws: predicting the first-passage-time distribution of an Ornstein–Uhlenbeck process and the nonlinear response-path laws of a Duffing oscillator. Since the theoretical framework is deliberately model-agnostic and covers a substantially broader class of operators than can be efficiently represented by any single practical architecture, our experiments instantiate the framework using task-adapted neural models rather than reproducing the theoretical construction verbatim. Both models outperform a fixed-feature MLP baseline and distribution-space kernel regression. These proof-of-concept demonstrations complement the approximation theory by supporting the learnability and practical relevance of distribution-to-distribution transformations for random systems.",
+    "code": "https://github.com/Noah4272357/distributional_operator",
+    "arxiv": "https://arxiv.org/abs/2609.33649",
+    "venue": "arXiv:2609.33649 [cs.LG]"
+  },
+  {
+    "title": "Neural Operators for Modeling of Neuronal Electrophysiological Dynamics under Complex Stimulation",
+    "authors": [
+      "Yichen Wang",
+      "Wenlian Lu"
+    ],
+    "year": 2026,
+    "pdf": "papers/complex_simulation.pdf",
+    "abstract": "Machine-learning surrogates can accelerate neuronal simulations, but their reliability is often evaluated only on simplified neuron models, elementary current injections, and trajectory-level errors. We investigate neural operators for learning the mapping from time-dependent stimulation currents to membrane-potential responses under substantially richer dynamical conditions. DeepONet, the Fourier neural operator (FNO), the wavelet neural operator, and a Fourier Transformer are compared on Hodgkin–Huxley neurons driven by multi-square-wave and Poisson current protocols. In addition to relative $L_2$ reconstruction error, the evaluation measures spike-time accuracy, firing-rate error, first-spike latency, and interspike-interval statistics, thereby testing whether waveform agreement translates into electrophysiological fidelity. The benchmark identifies FNO as the strongest overall architecture in predictive accuracy and computational efficiency. We subsequently apply FNO to a morphologically resolved layer 2/3 pyramidal-cell model from the Blue Brain Project, extending operator-based surrogate modeling from low-dimensional point neurons to a multi-compartment, conductance-based system with heterogeneous ion-channel dynamics. The resulting framework provides a systematic basis for assessing neural operators as practical accelerators of neuronal simulation and highlights the importance of complex stimulation and functionally meaningful metrics when selecting electrophysiological surrogates.",
+    "code": "https://github.com/Noah4272357/neuron_model_operator",
+    "venue": "2026 IEEE 27th China Conference on System Simulation Technology and its Applications (CCSSTA), pp. 780–787",
+    "url": "https://doi.org/10.1109/CCSSTA69471.2026.11635332"
+  },
+  {
+    "title": "DPNO: A Dual Path Architecture for Neural Operator",
+    "authors": [
+      "YiChen Wang",
+      "WenLian Lu"
+    ],
+    "year": 2025,
+    "pdf": "papers/dpno-dual-path-neural-operator.pdf",
+    "abstract": "Neural operators have emerged as a powerful tool for solving partial differential equations (PDEs) and other complex scientific computing tasks. However, the performance of single operator block is often limited, thus often requiring composition of basic operator blocks to achieve better performance. The traditional way of composition is staking those blocks like feedforward neural networks, which may not be very economic considering parameter-efficiency tradeoff. In this paper, we propose a novel dual path architecture that significantly enhances the capabilities of basic neural operators. The basic operator block is organized in parallel two paths which are similar with ResNet and DenseNet. By introducing this parallel processing mechanism, our architecture shows a more powerful feature extraction and solution approximation ability compared with the original model. We demonstrate the effectiveness of our approach through extensive numerical experiments on a variety of PDE problems, including the Burgers' equation, Darcy Flow Equation and the 2d Navier-Stokes equation. The experimental results indicate that on certain standard test cases, our model achieves a relative improvement of over 30% compared to the basic model. We also apply this structure on two standard neural operators (DeepONet and FNO) selected from different paradigms, which suggests that the proposed architecture has excellent versatility and offering a promising direction for neural operator structure design.",
+    "code": "https://github.com/Noah4272357/dpno",
+    "venue": "China Simulation Conference, pp. 397–410, Springer"
+  }
+]
