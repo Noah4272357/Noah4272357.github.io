@@ -1,0 +1,94 @@
+body {
+  max-width: 720px;
+  margin: auto;
+  padding: 0 6%;
+  background: #faf9f5;
+  color: #202b39;
+  font: 17px/1.6 system-ui, sans-serif;
+}
+    ul.skills {
+      list-style: none;            /* 去掉默认的圆点 */
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+ul.skills li {
+      background: #eef2ff;         /* 浅紫蓝背景 */
+      color: #1e40af;
+      padding: 0.4rem 1.1rem;
+      border-radius: 40px;         /* 胶囊形状 */
+      font-weight: 500;
+      font-size: 0.95rem;
+      border: 1px solid #c7d2fe;
+      transition: 0.15s;
+}
+header, main, footer {
+  padding: 42px 0;
+  border-top: 1px solid #cdd1d5;
+}
+header { border-top: 5px solid #234dc2; }
+small {
+  color: #234dc2;
+  font: bold 13px monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+h1, h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.12;
+  margin: 10px 0 18px;
+}
+h1 { font-size: clamp(44px, 9vw, 82px); }
+h2 { font-size: 27px; }
+em, a { color: #234dc2; }
+p { margin: 0 0 12px; }
+header p { max-width: 56ch; font-size: 19px; }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+nav a {
+  border: 1px solid #234dc2;
+  border-radius: 8px;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover, nav a:focus-visible {
+  background: #234dc2;
+  color: white;
+}
+label, #status { font-size: 15px; }
+input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 6px 0;
+  padding: 12px;
+  border: 1px solid #798492;
+  border-radius: 8px;
+  font: inherit;
+}
+article {
+  border-top: 1px dotted #a7b0be;
+  padding: 24px 0;
+}
+summary {
+  cursor: pointer;
+  color: #234dc2;
+  font: 24px/1.3 Georgia, serif;
+  margin-bottom: 12px;
+}
+details[open] + p { display: none; }
+details { overflow-wrap: anywhere; }
+details pre, details table { display: block; overflow-x: auto; }
+details img { max-width: 100%; }
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0;
+}
